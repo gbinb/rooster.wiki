@@ -1,1 +1,1 @@
-Welcome to the rooster wiki!
+1、一个简单的
